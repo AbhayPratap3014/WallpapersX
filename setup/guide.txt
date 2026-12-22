@@ -1,0 +1,54 @@
+WallpapersX   /   1.3.1
+Finish setup in each browser profile you use
+
+Browsers found in common locations
+@BROWSERS@
+
+Your rule
+    Folder       @FOLDER@
+    Match        AWS Certified Cloud Practitioner.pdf and numbered copies
+    Saved PDF    Set this in the extension after installation.
+
+Originals open normally until you save a valid PDF path.
+The folders are ready. Keep them in place. Disable older PDF Switch extensions
+before loading this version. Repeating setup creates a separate folder.
+
+CHROME / EDGE / COMPATIBLE CHROMIUM BROWSERS
+1. Open the browser's Extensions page.
+   Chrome   chrome://extensions
+   Edge     edge://extensions
+   Brave    brave://extensions
+   Vivaldi  vivaldi://extensions
+   Opera    opera://extensions
+2. Turn on Developer mode and click Load unpacked. Paste this folder path
+
+@DIR@\Chromium
+
+3. Open WallpapersX > Details and allow access to file URLs.
+   If the browser or administrator blocks unpacked extensions, stop there.
+4. In the WallpapersX options tab, paste the full Windows path of the saved
+   PDF. Click Save Settings, then Test PDF. If the tab did not open, use
+   the Extensions menu to open WallpapersX. Repeat in each browser.
+
+FIREFOX 153+   /   TEMPORARY TEST ONLY
+1. Open about:debugging#/runtime/this-firefox
+2. Choose Load Temporary Add-on and select this file
+
+@DIR@\Firefox\manifest.json
+
+3. In about:addons, find WallpapersX > Permissions and data.
+   Allow access to local files. Paste the saved PDF path in WallpapersX,
+   then click Save Settings and Test PDF.
+   This build has not been verified in a live Firefox session. Restarting
+   Firefox removes it. Permanent installation requires Mozilla signing.
+
+USING THE EXTENSION
+Open matching PDFs inside the browser. A download alone does not trigger it.
+While enabled, the rule applies automatically to numbered copies in the
+selected folder and its subfolders. Other filenames open normally.
+The address bar shows the saved file path. To view the actual downloaded
+PDF, choose Open original once from the extension while on a switched tab.
+To stop switching, disable or remove WallpapersX in that browser.
+
+The program uses local files only. Your PDF is not included or uploaded.
+If you move it, update the saved path in each browser and save settings.

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>WallpapersX</title>
+<link rel="stylesheet" href="popup.css"></head>
+<body class="options"><main>
+<header><h1>WallpapersX</h1><small id="status">SETUP</small></header><p class="purpose">Opens your saved PDF in place of matching local files.</p>
+<p id="permission" role="status"></p>
+<section id="viewing" hidden>
+<small>VIEWING SAVED COPY</small>
+<p id="current"></p>
+<button id="original" hidden>Open original once</button>
+</section>
+<label for="target">PDF FILENAME TO MATCH</label>
+<input id="target" autocomplete="off" placeholder="Example.pdf" spellcheck="false" aria-describedby="hint">
+<p id="hint">Includes numbered copies such as (1), (2) and (10).</p>
+<label for="scope">LOOK IN</label>
+<select id="scope">
+<option value="downloads">Selected folder and subfolders</option>
+<option value="local">Any local folder</option>
+</select>
+<details id="directory"><summary>View or change folder</summary>
+<label for="folder">LOCAL FOLDER</label>
+<input id="folder" placeholder="C:\Users\YourName\Downloads" spellcheck="false"></details>
+<label for="path">SAVED PDF &middot; FULL WINDOWS PATH</label>
+<textarea id="path" placeholder="D:\Documents\Saved.pdf" rows="2" spellcheck="false"></textarea>
+<div><button id="save">Save Settings</button><button id="test">Test PDF</button></div>
+<button id="open">Open saved copy</button>
+<p id="info" role="status"></p>
+</main><script src="core.js"></script><script src="popup.js"></script></body></html>

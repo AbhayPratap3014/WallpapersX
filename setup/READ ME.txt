@@ -1,0 +1,27 @@
+WallpapersX 1.3.1 for Windows
+============================
+
+This extension opens a saved PDF in place of an AWS Certified Cloud Practitioner.pdf
+download or any of its numbered copies when you open it in the browser. The
+original stays on disk. Your PDF and personal paths are not bundled.
+
+1. Extract this ZIP, double-click WallpapersX-Setup.cmd and follow the prompts.
+   The default watched folder is this Windows account's Downloads folder.
+   The program prepares local folders and opens START HERE.txt with their paths.
+
+2. In each browser where you want the extension, follow START HERE.txt.
+   Chrome and Edge use Developer mode > Load unpacked > Chromium folder.
+   In the extension details, turn on Allow access to file URLs.
+   Keep the created folders in place. Only one installation is needed per profile.
+
+3. In WallpapersX, paste the full local path to your saved PDF and choose
+   Save Settings. Test PDF opens that file for verification. File switching
+   starts only after you save a valid path. To see a switched file's original,
+   choose Open original once from the extension menu on that tab.
+
+Firefox 153+ has a temporary test build. It is unsigned and has not been
+tested in a live Firefox session. Restarting Firefox removes it. Other browsers
+that support unpacked Chromium extensions may work but have not been tested.
+
+To stop switching, disable or remove WallpapersX on the browser's Extensions page.
+The program does not change browser permissions or copy your files.
